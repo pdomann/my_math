@@ -1,4 +1,4 @@
-module my_math/v2
+module my_math
 
 go 1.27.0
 
